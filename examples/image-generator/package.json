@@ -1,0 +1,18 @@
+{
+  "name": "image-generator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit --strict --skipLibCheck --module nodenext --target es2022 --allowImportingTsExtensions src/actions.ts src/ai/index.ts src/manifest/index.ts",
+    "test": "node --test test.mjs",
+    "build": "anti build"
+  },
+  "dependencies": {
+    "@antispace/sdk": "0.0.19-beta.6"
+  },
+  "devDependencies": {
+    "@antispace/cli": "1.1.1-beta.3",
+    "@types/node": "22.20.8",
+    "typescript": "5.7.2"
+  }
+}
